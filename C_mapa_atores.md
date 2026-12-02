@@ -77,6 +77,14 @@ flowchart TD
 
 ## Atores e evidências
 
+### Decisões da entrevista que orientaram as categorias
+
+- **[Rodada 3](C_grill_transcript.md#rodada-3--atores-durante-a-ligação).** O participante decidiu que o Trabalhador Formal inicia a consulta e a Caixa Econômica Federal disponibiliza o canal. Essa decisão fundamenta as categorias **usuário direto** e **operadora do canal**. O CAIXA Cidadão é o canal da Caixa e a URA é sua interface automatizada.
+- **[Rodada 4](C_grill_transcript.md#rodada-4--atendimento-humano).** O participante decidiu incluir os atendentes humanos com base na oferta documentada de atendimento na central. Isso fundamenta a categoria **operadores de linha de frente**. A participação deles na consulta específica de Seguro-Desemprego permanece em aberto.
+- **[Rodada 6](C_grill_transcript.md#rodada-6--normatização-e-custeio).** O participante decidiu mostrar o CODEFAT e o FAT no bastidor. A decisão de representar o primeiro pela função de estabelecer regras e gerir o fundo fundamenta **governança e normatização**. A função de financiar o programa e receber os valores devolvidos fundamenta **fundo de custeio** para o FAT.
+
+### Papéis e evidências dos atores
+
 As fontes abaixo são as evidências consolidadas no [relatório final da Parte B](B_relatorio_assistente_v3.md). As rodadas remetem à [transcrição da entrevista](C_grill_transcript.md).
 
 | Ator | Categoria | Papel e relações | Entrada na jornada ou no contexto | Saída da jornada ou do contexto | Fonte de evidência | Rodada |
