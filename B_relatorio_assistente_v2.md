@@ -58,6 +58,30 @@ Em cumprimento às diretrizes de revisão, a tabela abaixo apresenta o tratament
 | **26** | Atores de modalidades específicas omitidos e falta da agência Caixa no saque assistido | **(a) Corrigido com texto novo** | Incluídos Inspeção do Trabalho/Auditor-Fiscal (resgatado), INSS (legado defeso), negociação coletiva (bolsa qualificação) e agência da Caixa (saque assistido e contestação de pagamento) (**Seções 1.2, 3.1, 3.2 e 4.4**). | 
 | **27** | Referências sem vínculo verificável com afirmações centrais e divergência entre FAQs da Caixa | **(a) Corrigido com texto novo** | Removidas fontes genéricas/impertinentes, vinculadas URLs, dispositivos e páginas específicas às afirmações e registrada a divergência entre a FAQ antiga da Caixa e o fluxo vigente (**Seções 1.2 e 5**). | 
 
+### Fundamentação dos itens 18 a 27
+
+A matriz acima indica o tratamento dado a cada apontamento. Este quadro reúne a fundamentação dos itens 18 a 27 perto da matriz. As seções indicadas desenvolvem a análise e registram as lacunas.
+
+**18 — Reclamação, denúncia, supervisão e recurso (§ 3.4).** O SAC recebe reclamações sobre o atendimento da Caixa. A Ouvidoria da Caixa trata demandas que os canais anteriores não solucionaram. O Canal de Denúncias trata indícios de irregularidade, e o Banco Central recebe reclamações sobre serviços financeiros regulados. O MTE analisa recursos sobre o benefício pelos canais próprios. O número de denúncia adotado no relatório é o do diretório de atendimento da Caixa. A validade operacional de outro contato fica em aberto. [Atendimento da Caixa](https://www.caixa.gov.br/atendimento/Paginas/default.aspx) · [Banco Central](https://www.bcb.gov.br/meubc/registrar_reclamacao) · [Carta de recurso do MTE](https://www.gov.br/pt-br/servicos/cadastrar-recurso-relativo-ao-seguro-desemprego)
+
+**19 — Pedidos de informação e ouvidoria (§ 3.4).** A CGU orienta que pedidos de acesso à informação sejam registrados no Informa.BR desde 30/06/2026. Manifestações de ouvidoria continuam no Fala.BR. O Informa.BR é a via para pedir documentos sobre a operação da URA. [CGU — migração para o Informa.BR](https://falabr.cgu.gov.br/web/cidadao/novo-informa-br)
+
+**20 — Incidente de maio de 2023 (§ 3.3).** O relatório da Ouvidoria do MTE, p. 9, registra a devolução de 45.335 parcelas programadas para 16/05/2023 por indisponibilidade na operação TED e o pagamento em 23/05/2023. O episódio documenta uma falha na rota interbancária de pagamento. [Relatório da Ouvidoria do MTE, p. 9](https://www.gov.br/trabalho-e-emprego/pt-br/canais_atendimento/ouvidoria/relatorios/relatorio-de-atividades-21-de-abil-a-31-de-agosto-ii-relatorio-quadrimestral-da-ouvidoria-do-mte.pdf#page=9)
+
+**21 — CODEFAT e devolução de valores (§§ 1.1 e 3.2).** O art. 19 da Lei nº 7.998/1990 fundamenta a competência do CODEFAT. O Tema 1.136 trata do prazo máximo infralegal para o trabalhador formal requerer o benefício. No pagamento, o art. 21 da resolução disciplina a devolução ao FAT da parcela não sacada. Os arts. 25–26 tratam da restituição ou compensação de valores recebidos indevidamente. O efeito de uma mudança normativa sobre o conteúdo da URA depende de evidência específica. [Lei nº 7.998/1990, arts. 19 e 25-A](https://www.planalto.gov.br/ccivil_03/leis/l7998compilado.htm) · [STJ, Tema 1.136](https://scon.stj.jus.br/SCON/pesquisar.jsp?b=ACOR&livre=1961072) · [Resolução nº 957/2022, arts. 21 e 25–26](https://portalfat.trabalho.gov.br/wp-content/uploads/2026/09/Resolucao-no-957-de-21-de-setembro-de-2022-Revisao-do-SD.pdf)
+
+**22 — Troca de dados entre o MTE e a Caixa (§ 4.1).** O art. 65 da resolução documenta a emissão e a entrega dos lotes pelo MTE, o retorno da informação sobre pagamentos pelo agente pagador e o ateste pelo Ministério. A participação do agente pagador na devolução de valores não sacados consta do art. 21. A fonte, a interface e a frequência de atualização dos dados usados na URA permanecem em aberto. [Resolução nº 957/2022, arts. 21 e 64–67](https://portalfat.trabalho.gov.br/wp-content/uploads/2026/09/Resolucao-no-957-de-21-de-setembro-de-2022-Revisao-do-SD.pdf)
+
+**23 — Dataprev e identidade digital (§ 4.2).** O MTE informa que a Dataprev desenvolveu a plataforma Facilita e que os protocolos usam autenticação pela conta Gov.br. A autenticação e as bases consultadas na ligação para a Caixa ficam em aberto. [Facilita — MTE](https://www.gov.br/trabalho-e-emprego/pt-br/servicos/facilita)
+
+**24 — Operadores do atendimento (§ 4.3).** A Caixa divulga atendimento humano na central. A área gestora da fila, o fornecedor técnico da URA e a eventual terceirização dessa consulta permanecem em aberto. As referências históricas precisam de contrato, objeto, vigência e vínculo com a fila para sustentar a identificação de um operador. [Telefones da Caixa](https://www.caixa.gov.br/atendimento/telefones-app/Paginas/default.aspx) · [Planilha contratual da Caixa, fevereiro de 2024](https://www.caixa.gov.br/Downloads/caixa-documentacao-basica-21/Execucao_Contratual_fev_2024.xlsx)
+
+**25 — Rede de atendimento e controle institucional (§ 4.4).** O FAT é o fundo de custeio. O CODEFAT estabelece regras e o MTE gere a execução institucional. O SINE aparece na recepção do requerimento, o banco destinatário na rota de crédito e agências, lotéricas e correspondentes nas rotas de saque. A atuação do TCU e da CGU descrita no relatório é institucional. A eventual atuação de prestador no canal de denúncias fica restrita àquele serviço e depende de documentação própria. [Lei nº 7.998/1990, arts. 10 e 19](https://www.planalto.gov.br/ccivil_03/leis/l7998compilado.htm) · [Carta de serviço de Seguro-Desemprego](https://www.gov.br/pt-br/servicos/solicitar-o-seguro-desemprego)
+
+**26 — Atores por modalidade (§§ 1.2, 3.1, 3.2 e 4.4).** No recorte formal, a agência da Caixa aparece como via de saque assistido e de orientação quando o recebimento não é localizado. Fora desse recorte, o resgatado envolve a Inspeção do Trabalho e o Auditor-Fiscal, o defeso tem processos legados no INSS e a bolsa de qualificação depende de instrumento coletivo envolvendo empregador e representação dos trabalhadores. [Resolução nº 957/2022, arts. 49 e 53–55](https://portalfat.trabalho.gov.br/wp-content/uploads/2026/09/Resolucao-no-957-de-21-de-setembro-de-2022-Revisao-do-SD.pdf) · [Carta do Seguro-Defeso](https://www.gov.br/pt-br/servicos/solicitar-seguro-defeso-pescador-artesanal) · [FAQ do MTE, questão 26](https://www.gov.br/pt-br/temas/perguntas-frequentes-seguro-desemprego)
+
+**27 — Rastreabilidade e divergência sobre agências (§§ 1.2, 4.3 e 5).** A FAQ antiga da Caixa menciona agências credenciadas para solicitar o benefício. Para o fluxo formal vigente, a análise adota o art. 5º da resolução e a carta Gov.br, que documentam as vias de solicitação digital e presencial. Para identificar empresa operadora da fila, falta demonstrar no documento contratual a linha ou cláusula, o objeto, a vigência e a relação com o 0800. [FAQ antiga da Caixa](https://www.caixa.gov.br/beneficios-trabalhador/seguro-desemprego/Paginas/perguntas-frequentes.aspx) · [Carta Gov.br](https://www.gov.br/pt-br/servicos/solicitar-o-seguro-desemprego) · [Resolução nº 957/2022, art. 5º](https://portalfat.trabalho.gov.br/wp-content/uploads/2026/09/Resolucao-no-957-de-21-de-setembro-de-2022-Revisao-do-SD.pdf)
+
 ## 1. Marco Normativo, Competências e Regimes por Modalidade
 
 ### 1.1. Base legal atualizada e divisão institucional de papéis
@@ -233,7 +257,8 @@ Os canais de escalonamento e controle possuem competências jurídicas distintas
 | **Ouvidoria Caixa (0800 725 7474)** | Instância recursal interna de atendimento (2ª instância) | Demandas não solucionadas satisfatoriamente pelo SAC ou agências da Caixa (exige protocolo prévio). | 
 | **Canal de Denúncias da Caixa** | Apuração de indícios de fraude, corrupção ou ilícitos internos/externos | **Número confirmado:** **0800 721 0738** (página *Atendimento da Caixa* e *Relatório de Integridade/CORED 2025*). *Nota em aberto:* a página do SIC da Caixa ainda exibe um segundo número (`0800 721 0738` vs. numeração anterior divulgada no SIC), cuja validade operacional permanece sem confirmação. | 
 | **Banco Central do Brasil (BCB)** | Regulador e supervisor do Sistema Financeiro Nacional | Registro de reclamação sobre serviços financeiros regulados (encaminhada à Caixa para resposta e usada para supervisão). Não decide mérito de Seguro-Desemprego. | 
-| **Ouvidoria / Recursos do MTE** | Instância administrativa do gestor do programa | Revisão de indeferimento, cálculo de parcelas, bloqueios de habilitação ou demora na análise do benefício. | 
+| **Ouvidoria do MTE** | Canal de manifestações sobre o serviço | Reclamações sobre demora ou falha no atendimento, pelo Fala.BR. |
+| **Canais de recurso do MTE** | Vias de impugnação administrativa | Revisão das decisões previstas no art. 27 da Resolução nº 957/2022, pelos canais próprios. | 
 | **Plataforma Informa.BR (CGU)** | Pedidos de Acesso à Informação (Lei nº 12.527/2011 — LAI) | **Rota vigente desde 30/06/2026** (conforme comunicado da CGU e página do SIC da Caixa) para solicitar documentos públicos (como roteiro da URA, contratos ou especificações técnicas). O **Fala.BR** permanece ativo para manifestações de ouvidoria. | 
 
 ## 4. Ecossistema de Atores, Troca de Dados e Governança
@@ -242,11 +267,9 @@ Os canais de escalonamento e controle possuem competências jurídicas distintas
 
 Os **arts. 64 a 67 da Resolução CODEFAT nº 957/2022** estabelecem formalmente o ciclo institucional de troca de informações entre o MTE e a Caixa na execução do pagamento:
 
-1. O **MTE** habilita os beneficiários, emite e transmite os lotes de Documentos de Seguro-Desemprego ao agente pagador (**art. 64**);
-
-2. A **Caixa** processa os créditos/pagamentos e informa periodicamente ao MTE a relação de parcelas pagas e não pagas (**arts. 65 e 66**);
-
-3. O **MTE** exerce a gestão, o acompanhamento e o ateste dos serviços prestados pelo agente pagador (**art. 67**), retornando ao FAT os recursos correspondentes às parcelas não pagas no prazo regulamentar.
+1. O **MTE** habilita os beneficiários, emite e entrega os lotes de Documentos de Seguro-Desemprego à Caixa (**art. 65, caput**). Os recursos chegam à Caixa na qualidade de agente pagador (**art. 64**).
+2. A **Caixa** executa o pagamento, informa ao sistema as parcelas pagas e não pagas (**art. 65, § 4º**) e devolve ao FAT os valores de parcelas disponibilizadas para saque e não sacadas no prazo (**art. 21 e art. 65, § 3º**).
+3. O **MTE** gerencia a execução dos lotes e atesta os serviços (**art. 65, § 4º**). O **art. 66** disciplina a remuneração dos serviços bancários, e o **art. 67** prevê o relatório final de execução da Caixa ao Ministério.
 
 **Questão técnica mantida em aberto:** Embora o fluxo em lote entre MTE e Caixa esteja normativamente comprovado, **não há documentação pública** que detalhe a arquitetura tecnológica da URA do 0800 726 0207 — especificamente, qual base interna da Caixa a URA consulta durante a chamada, se há atualização em tempo real ou apenas reflexo dos lotes processados, e qual interface conecta a telefonia aos sistemas bancários.
 
@@ -286,7 +309,7 @@ Por fim, delimita-se com precisão a função de cada ator periférico ou instit
 
 ## 5. Referências Verificadas e Vinculadas
 
-### 6.1. Legislação e Atos Normativos
+### 5.1. Legislação e Atos Normativos
 
 * **Lei nº 7.998, de 11 de janeiro de 1990** (arts. 10, 15, 18, 19 e 25-A — custeio pelo FAT, pagamento pelos bancos oficiais federais e competência normativa do CODEFAT): `https://www.planalto.gov.br/ccivil_03/leis/l7998compilado.htm`
 
@@ -298,7 +321,7 @@ Por fim, delimita-se com precisão a função de cada ator periférico ou instit
 
 * **Governo Federal — Publicação da Lei nº 15.399/2026** (novas regras aplicáveis à concessão do Seguro-Defeso ao pescador artesanal): `https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/05/publicada-lei-que-fixa-novas-regras-para-concessao-do-seguro-desemprego-a-pescadores-no-periodo-do-defeso`
 
-### 6.2. Portais Oficiais do Ministério do Trabalho e Emprego (MTE) e Gov.br
+### 5.2. Portais Oficiais do Ministério do Trabalho e Emprego (MTE) e Gov.br
 
 * **Carta de Serviços Gov.br — Solicitar o Seguro-Desemprego** (fluxo vigente, canais digitais/presenciais e ordem operacional de pagamento): `https://www.gov.br/pt-br/servicos/solicitar-o-seguro-desemprego`
 
@@ -320,7 +343,7 @@ Por fim, delimita-se com precisão a função de cada ator periférico ou instit
 
 * **Relatório de Atividades da Ouvidoria do MTE (2º Quadrimestre de 2023, p. 9)** (comprovação oficial da devolução de 45.335 parcelas por falha TED em 16/05/2023 e pagamento em 23/05/2023): `https://www.gov.br/trabalho-e-emprego/pt-br/canais_atendimento/ouvidoria/relatorios/relatorio-de-atividades-21-de-abil-a-31-de-agosto-ii-relatorio-quadrimestral-da-ouvidoria-do-mte.pdf`
 
-### 6.3. Portais Oficiais da Caixa Econômica Federal, Controle Externo e LAI
+### 5.3. Portais Oficiais da Caixa Econômica Federal, Controle Externo e LAI
 
 * **Caixa — Telefones e Aplicativos** (divulgação do 0800 726 0207, atendimento eletrônico 24/7 e janelas humanas seg–sex 8h–21h e sáb 10h–16h): `https://www.caixa.gov.br/atendimento/telefones-app/Paginas/default.aspx`
 
